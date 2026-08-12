@@ -15,6 +15,7 @@ export default function Page() {
       .then((data) => {
         setProducts(data.___);
       });
+    // localStorage дээр greeting нэртэй hello гэдэг утгыг хадгална
   }, []);
 
   // LEVEL 2
